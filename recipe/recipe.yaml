@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.2"
+  version: "0.2.3"
 
 package:
   name: instanttensor
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/i/instanttensor/instanttensor-${{ version }}.tar.gz
-  sha256: aca07c1afe4fde23dcbfb53044e2bef50dad4c0af054317acc669a1c8dc2b325
+  sha256: cca5479c2ef7763c46fc72e0f1bd8dd71f3206d0d2d49c7c3c5d10f2454abc4c
 
 build:
-  number: 1
+  number: 0
   skip: not linux
   script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
 
